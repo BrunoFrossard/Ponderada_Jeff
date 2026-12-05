@@ -1,8 +1,6 @@
-# Ponderada Jeff — Transformers: um Transformer para o abM
-
-Nome: Bruno Frossard Silva  
-Curso e turma: Engenharia da Computação — M 08  
-Matrícula (RA): 202510290
+# Ponderada Jeff — Transformers
+Bruno Frossard Silva - Engenharia da Computação — M 08  
+RA: 202510290
 
 ## Como rodar os testes
 

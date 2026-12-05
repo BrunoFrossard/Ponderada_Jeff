@@ -17,7 +17,7 @@ Os 20 testes passaram. O notebook `ponderada.ipynb` foi executado com o RA acima
 
 ## 1. Um Transformer resolve o abM melhor que uma RNN?
 
-Neste experimento, não.No teste com sequências de 16 símbolos, Transformer, RNN simples e LSTM tiveram **100% de acurácia**, inclusive em cada faixa de distância avaliada. Quando treinados e testados em sequências de 40 símbolos, os três também alcançaram **100%** em todas as faixas. O Transformer resolveu o abM, mas os dados não mostram vantagem de acurácia sobre a RNN. Ele usou 17.314 parâmetros, contra 12.770 da RNN simples e 15.938 da LSTM; esses números também não medem tempo de treino ou custo de inferência.
+Neste experimento, não.No teste com sequências de 16 símbolos, Transformer, RNN simples e LSTM tiveram 100% de acurácia, inclusive em cada faixa de distância avaliada. Quando treinados e testados em sequências de 40 símbolos, os três também alcançaram 100% em todas as faixas. O Transformer resolveu o abM, mas os dados não mostram vantagem de acurácia sobre a RNN. Ele usou 17.314 parâmetros, contra 12.770 da RNN simples e 15.938 da LSTM; esses números também não medem tempo de treino ou custo de inferência.
 
 ## 2. O que os seus próprios números sustentam, e o que não sustentam?
 
